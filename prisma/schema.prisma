@@ -3,8 +3,8 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = psql 'postgresql://neondb_owner:npg_ZFHP81pLDyJW@ep-billowing-block-ac0trtxw-pooler.sa-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require'
+  provider = "postgresql" // ou "sqlite" se preferir mais simples
+  url      = env("DATABASE_URL")
 }
 
 model Genre {
